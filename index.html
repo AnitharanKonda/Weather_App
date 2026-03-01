@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Weather Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+
+  <div class="app">
+    <div class="title">Weather Pro</div>
+
+    <div class="search">
+      <input id="cityInput" placeholder="Search city..." />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="error" class="error"></div>
+
+    <div id="weatherBox" class="weather">
+      <div id="cityName"></div>
+      <div id="temp" class="temp"></div>
+      <div id="desc" class="desc"></div>
+
+      <div class="details">
+        <div class="card">
+          <div class="label">Humidity</div>
+          <div id="humidity" class="value"></div>
+        </div>
+        <div class="card">
+          <div class="label">Wind</div>
+          <div id="wind" class="value"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
