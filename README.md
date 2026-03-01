@@ -90,7 +90,7 @@ const API_KEY = "YOUR_API_KEY";
 
 **Your Name**
 
-* GitHub: https://github.com/your-username
+* GitHub: https://github.com/AnitharanKonda
 
 ---
 
